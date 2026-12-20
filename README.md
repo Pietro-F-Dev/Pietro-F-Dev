@@ -1,253 +1,107 @@
-<!-- =============================================== -->
-<!--   ANIMATED HEADER                               -->
-<!-- =============================================== -->
+<!-- ================= HEADER ================= -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e40af,100:06b6d4&height=220&section=header&text=Pietro%20Minto&fontSize=58&fontColor=ffffff&fontAlignY=36&desc=Full%20Stack%20Developer&descSize=20&descAlignY=56&descColor=e0f2fe&animation=fadeIn" />
 
 <div align="center">
-  
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=28&duration=2500&pause=600&color=00F5FF&center=true&vCenter=true&multiline=true&repeat=true&width=800&height=180&lines=%3E+INITIALIZING+SYSTEM...;%3E+ACCESS+GRANTED+%E2%9C%93;%3E+WELCOME%2C+VISITOR.;%3E+LOADING+PROFILE..." alt="Terminal typing" />
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=06B6D4&center=true&vCenter=true&width=800&lines=Transformando+ideias+em+produtos+reais+%F0%9F%9A%80;Do+front-end+ao+banco+de+dados;Criador+do+FlowDesk+%E2%80%94+SaaS+de+gest%C3%A3o;Sempre+aprendendo%2C+sempre+construindo;Pronto+para+meu+pr%C3%B3ximo+desafio+%F0%9F%92%BC" alt="Typing" />
+
+<br>
+
+<img src="https://img.shields.io/badge/Aberto_a-Estágio_|_Júnior-06b6d4?style=for-the-badge&labelColor=0f172a" />
+<img src="https://img.shields.io/badge/Local-Paraná,_Brasil-06b6d4?style=for-the-badge&labelColor=0f172a" />
+<img src="https://img.shields.io/badge/Inglês-Avançado-06b6d4?style=for-the-badge&labelColor=0f172a" />
 
 </div>
 
-<div align="center">
-  <img src="https://raw.githubusercontent.com/bornmay/bornmay/Update/svg/Bottom.svg" width="100%" />
-</div>
+<br>
 
-<!-- =============================================== -->
-<!--   REAL SVG BANNER (replaces broken ANSI)        -->
-<!-- =============================================== -->
-<!-- Status badges -->
-<div align="center">
-  
-  <img src="https://img.shields.io/badge/STATUS-ONLINE-00f5ff?style=for-the-badge&labelColor=0d1117" />
-  <img src="https://img.shields.io/badge/OPEN_TO_WORK-YES-39ff14?style=for-the-badge&labelColor=0d1117" />
-  <img src="https://img.shields.io/badge/LOCATION-BRAZIL_🇧🇷-ff006e?style=for-the-badge&labelColor=0d1117" />
+<!-- ================= SOBRE ================= -->
+<h2 align="center">👨‍💻 Sobre mim</h2>
 
-</div>
+<table align="center"><tr>
+<td width="50%" valign="top">
 
-<div align="center">
-  
-  <img src="https://komarev.com/ghpvc/?username=Pietro-F-Dev&label=PROFILE+VIEWS&color=00f5ff&style=for-the-badge" />
-  <img src="https://img.shields.io/github/followers/Pietro-F-Dev?label=FOLLOWERS&style=for-the-badge&color=00f5ff&labelColor=0d1117" />
-  <img src="https://img.shields.io/github/stars/Pietro-F-Dev?label=STARS&style=for-the-badge&color=00f5ff&labelColor=0d1117" />
+- 🎓 **Engenharia de Software** na UniCesumar
+- 🚀 **Formação Full Stack** pelo DevClub
+- ⭐ Criador do **FlowDesk**, SaaS de gestão de projetos
+- 🏥 Dashboards para a **Vigilância Sanitária de Londrina**
+- 🤝 Organizado, comunicativo e focado em equipe
 
-</div>
-
----
-
-<!-- =============================================== -->
-<!--   ABOUT ME - DOSSIER                            -->
-<!-- =============================================== -->
-
-<h2 align="center">
-  <img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="30"> 
-  CLASSIFIED FILE: PIETRO_MINTO.dat
-</h2>
-
-<table>
-<tr>
-<td width="55%">
+</td>
+<td width="50%" valign="top">
 
 ```js
-const developer = {
-  🆔: "Pietro Fulan Minto",
-  🎂: 18,
-  📍: "Brazil",
-  🎓: {
-    university: "Unicesumar",
-    course: "Software Engineering",
-    bootcamp: "DevClub"
-  },
-  💼: {
-    status: "Open to work 🟢",
-    lookingFor: "Internship | Junior",
-    workMode: ["Remote", "Hybrid", "On-site"]
-  },
-  💡: {
-    passion: "Solving real problems with code",
-    superpower: "Learning fast and under pressure",
-    weakness: "Coffee > Sleep"
-  },
-  🧠: {
-    learning: ["React", "TypeScript", "Node.js"],
-    nextMission: "Master fullstack architecture"
-  }
+const pietro = {
+  idade: 19,
+  stack: ["React", "TypeScript", "Node.js"],
+  dados: ["MongoDB", "PostgreSQL"],
+  buscando: ["Estágio", "Júnior"],
+  modalidade: ["Remoto", "Híbrido", "Presencial"],
 };
-
-console.log(`> Connecting with ${developer.🆔}...`);
-// > Status: Ready to build something amazing 🚀
 ```
 
 </td>
-<td width="45%" align="center">
+</tr></table>
 
-<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="100%" />
+<!-- ================= PROJETOS ================= -->
+<h2 align="center">🚀 Projetos em destaque</h2>
 
-<br><br>
-
-```diff
-+ 🎯 Focus: Web Development
-+ 🚀 Vibe: Build. Break. Learn.
-! ⚡ Mood: Always coding
-- 😴 Status: Sleep is overrated
-```
-
+<table align="center">
+<tr>
+<td align="center" width="33%">
+<h3>⭐ FlowDesk</h3>
+<sub>SaaS de gestão de projetos com landing page e planos</sub><br><br>
+<img src="https://img.shields.io/badge/React-0f172a?style=flat-square&logo=react&logoColor=06b6d4" />
+<img src="https://img.shields.io/badge/TypeScript-0f172a?style=flat-square&logo=typescript&logoColor=06b6d4" />
+<img src="https://img.shields.io/badge/MongoDB-0f172a?style=flat-square&logo=mongodb&logoColor=06b6d4" /><br><br>
+<a href="https://saas-flowdesk.vercel.app/">🌐 Deploy</a> · <a href="https://github.com/Pietro-F-Dev/SaasProject">💻 Código</a>
+</td>
+<td align="center" width="33%">
+<h3>🏥 SaúdeTech</h3>
+<sub>Dashboards para a Vigilância Sanitária de Londrina</sub><br><br>
+<img src="https://img.shields.io/badge/PostgreSQL-0f172a?style=flat-square&logo=postgresql&logoColor=06b6d4" />
+<img src="https://img.shields.io/badge/Docker-0f172a?style=flat-square&logo=docker&logoColor=06b6d4" /><br><br>
+<a href="https://github.com/Pietro-F-Dev/saudetech-dashboards/tree/feature/dashboard-26003554-2">💻 Código</a>
+</td>
+<td align="center" width="33%">
+<h3>💰 OrganizaCash</h3>
+<sub>Controle financeiro com gráficos e indicadores</sub><br><br>
+<img src="https://img.shields.io/badge/React-0f172a?style=flat-square&logo=react&logoColor=06b6d4" />
+<img src="https://img.shields.io/badge/Node.js-0f172a?style=flat-square&logo=nodedotjs&logoColor=06b6d4" /><br><br>
+<a href="https://organizacash.vercel.app/">🌐 Deploy</a> · <a href="https://github.com/Pietro-F-Dev/organizacash">💻 Código</a>
 </td>
 </tr>
 </table>
 
----
+<!-- ================= TECNOLOGIAS ================= -->
+<h2 align="center">🛠️ Tecnologias</h2>
 
-<!-- =============================================== -->
-<!--   PROGRAMMER JOKE - JOKE API                    -->
-<!-- =============================================== -->
+<table align="center">
+<tr><td align="center"><b>Front-end</b></td><td><img src="https://skillicons.dev/icons?i=html,css,js,ts,react,tailwind,vite" /></td></tr>
+<tr><td align="center"><b>Back-end</b></td><td><img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,postgres,docker" /></td></tr>
+<tr><td align="center"><b>Ferramentas</b></td><td><img src="https://skillicons.dev/icons?i=git,github,vscode,figma,vercel" /></td></tr>
+</table>
 
-<h2 align="center">🎭 JOKE OF THE DAY</h2>
-
-<div align="center">
-  
-  <img src="https://readme-jokes.vercel.app/api?theme=tokyonight&hideBorder=true" alt="Jokes Card" />
-
-</div>
-
----
-
-<!-- =============================================== -->
-<!--   TECH ARSENAL (all standardized)               -->
-<!-- =============================================== -->
-
-<h2 align="center">⚔️ TECH ARSENAL</h2>
+<!-- ================= ESTATÍSTICAS ================= -->
+<h2 align="center">📊 Atividade no GitHub</h2>
 
 <div align="center">
 
-### 🎨 Front-end
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,tailwind,vite&perline=7" />
+<img src="https://streak-stats.demolab.com/?user=Pietro-F-Dev&background=00000000&border=06b6d4&ring=06b6d4&fire=1e40af&currStreakNum=06b6d4&sideNums=06b6d4&currStreakLabel=06b6d4&sideLabels=8b949e&dates=8b949e&stroke=1e40af" />
 
-### ⚙️ Back-end
-<img src="https://skillicons.dev/icons?i=nodejs,express&perline=7" />
+<br><br>
 
-### 🧰 Tools & Deploy
-<img src="https://skillicons.dev/icons?i=git,github,vscode,figma,vercel,netlify&perline=7" />
+<img width="90%" src="https://ghchart.rshah.org/06b6d4/Pietro-F-Dev" alt="Contribuições" />
 
 </div>
 
----
-
-<!-- =============================================== -->
-<!--   QUOTE BOX - ROTATING QUOTE                    -->
-<!-- =============================================== -->
-
-<h2 align="center">💭 DEV PHILOSOPHY</h2>
-
-<div align="center">
-  
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" />
-
-</div>
-
----
-
-<!-- =============================================== -->
-<!--   PROJECTS                                      -->
-<!-- =============================================== -->
-<p align="center">
-  <a href="https://portfolio-pietrofdev.vercel.app">
-    <img src="https://img.shields.io/badge/🌐_VIEW_FULL_PORTFOLIO-0d1117?style=for-the-badge&logoColor=00f5ff&labelColor=0d1117&color=00f5ff" />
-  </a>
-</p>
-
----
-
-<!-- =============================================== -->
-<!--   GITHUB ANALYTICS                              -->
-<!-- =============================================== -->
-<div align="center">
-  
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Pietro-F-Dev&theme=tokyonight&hide_border=true&background=0d1117&ring=00f5ff&fire=ff006e&currStreakLabel=00f5ff" />
-
-</div>
-
-<div align="center">
-  
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Pietro-F-Dev&theme=react-dark&bg_color=0d1117&color=00f5ff&line=ff006e&point=ffffff&hide_border=true&area=true" />
-
-</div>
-
----
-
-<!-- =============================================== -->
-<!--   ANIMATED SNAKE                                -->
-<!-- =============================================== -->
-
-<h2 align="center">🐍 CONTRIBUTION SNAKE</h2>
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/Pietro-F-Dev/Pietro-F-Dev/output/github-contribution-grid-snake-dark.svg" />
-</div>
-
----
-
-<!-- =============================================== -->
-<!--   TROPHIES                                      -->
-<!-- =============================================== -->
-
-<h2 align="center">🏆 UNLOCKED ACHIEVEMENTS</h2>
-
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Pietro-F-Dev&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&row=1&column=7" />
-</div>
-
----
-
-<!-- =============================================== -->
-<!--   CONTACT                                       -->
-<!-- =============================================== -->
-
-<h2 align="center">📡 ESTABLISH CONNECTION</h2>
-
-```bash
-$ pietro --connect
-> Starting handshake...
-> Waiting for you on the other side of the connection... 🔗
-```
+<!-- ================= CONTATO ================= -->
+<h2 align="center">📡 Vamos conversar?</h2>
 
 <p align="center">
-  <a href="https://portfolio-pietrofdev.vercel.app" target="_blank">
-    <img src="https://img.shields.io/badge/-PORTFOLIO-0d1117?style=for-the-badge&logo=vercel&logoColor=00f5ff&labelColor=0d1117" />
-  </a>
-  <a href="https://www.linkedin.com/in/pietro-minto/" target="_blank">
-    <img src="https://img.shields.io/badge/-LINKEDIN-0d1117?style=for-the-badge&logo=linkedin&logoColor=00f5ff&labelColor=0d1117" />
-  </a>
-  <a href="mailto:pietrofulanminto@gmail.com">
-    <img src="https://img.shields.io/badge/-EMAIL-0d1117?style=for-the-badge&logo=gmail&logoColor=00f5ff&labelColor=0d1117" />
-  </a>
-  <a href="https://www.instagram.com/pietro_f_minto/" target="_blank">
-    <img src="https://img.shields.io/badge/-INSTAGRAM-0d1117?style=for-the-badge&logo=instagram&logoColor=00f5ff&labelColor=0d1117" />
-  </a>
+  <a href="https://portfolio-pietrofdev.vercel.app"><img src="https://img.shields.io/badge/Portfólio-0f172a?style=for-the-badge&logo=vercel&logoColor=06b6d4" /></a>
+  <a href="https://www.linkedin.com/in/pietro-minto/"><img src="https://img.shields.io/badge/LinkedIn-0f172a?style=for-the-badge&logo=linkedin&logoColor=06b6d4" /></a>
+  <a href="mailto:pietrofminto@gmail.com"><img src="https://img.shields.io/badge/E--mail-0f172a?style=for-the-badge&logo=gmail&logoColor=06b6d4" /></a>
 </p>
 
----
-
-<!-- =============================================== -->
-<!--   FINAL SIGNATURE                               -->
-<!-- =============================================== -->
-
-<div align="center">
-
-```diff
-@@ "Clean code is not written by following a set of rules. It is written by someone who cares." @@
-+ - Robert C. Martin
-```
-
-</div>
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/bornmay/bornmay/Update/svg/Bottom.svg" width="100%" />
-</div>
-
-<div align="center">
-  
-  ### ⭐ If you made it this far, consider leaving a star on one of my projects! ⭐
-  
-  <img src="https://media.giphy.com/media/du3J3cXyzhj75IOgvA/giphy.gif" width="50" />
-
-</div>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,50:1e40af,100:0f172a&height=120&section=footer" />
