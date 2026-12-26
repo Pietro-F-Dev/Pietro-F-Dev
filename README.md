@@ -1,107 +1,63 @@
-<!-- ================= HEADER ================= -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e40af,100:06b6d4&height=220&section=header&text=Pietro%20Minto&fontSize=58&fontColor=ffffff&fontAlignY=36&desc=Full%20Stack%20Developer&descSize=20&descAlignY=56&descColor=e0f2fe&animation=fadeIn" />
-
-<div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=06B6D4&center=true&vCenter=true&width=800&lines=Transformando+ideias+em+produtos+reais+%F0%9F%9A%80;Do+front-end+ao+banco+de+dados;Criador+do+FlowDesk+%E2%80%94+SaaS+de+gest%C3%A3o;Sempre+aprendendo%2C+sempre+construindo;Pronto+para+meu+pr%C3%B3ximo+desafio+%F0%9F%92%BC" alt="Typing" />
-
-<br>
-
-<img src="https://img.shields.io/badge/Aberto_a-Estágio_|_Júnior-06b6d4?style=for-the-badge&labelColor=0f172a" />
-<img src="https://img.shields.io/badge/Local-Paraná,_Brasil-06b6d4?style=for-the-badge&labelColor=0f172a" />
-<img src="https://img.shields.io/badge/Inglês-Avançado-06b6d4?style=for-the-badge&labelColor=0f172a" />
-
-</div>
-
-<br>
-
-<!-- ================= SOBRE ================= -->
-<h2 align="center">👨‍💻 Sobre mim</h2>
-
-<table align="center"><tr>
-<td width="50%" valign="top">
-
-- 🎓 **Engenharia de Software** na UniCesumar
-- 🚀 **Formação Full Stack** pelo DevClub
-- ⭐ Criador do **FlowDesk**, SaaS de gestão de projetos
-- 🏥 Dashboards para a **Vigilância Sanitária de Londrina**
-- 🤝 Organizado, comunicativo e focado em equipe
-
-</td>
-<td width="50%" valign="top">
-
-```js
-const pietro = {
-  idade: 19,
-  stack: ["React", "TypeScript", "Node.js"],
-  dados: ["MongoDB", "PostgreSQL"],
-  buscando: ["Estágio", "Júnior"],
-  modalidade: ["Remoto", "Híbrido", "Presencial"],
-};
-```
-
-</td>
-</tr></table>
-
-<!-- ================= PROJETOS ================= -->
-<h2 align="center">🚀 Projetos em destaque</h2>
-
-<table align="center">
-<tr>
-<td align="center" width="33%">
-<h3>⭐ FlowDesk</h3>
-<sub>SaaS de gestão de projetos com landing page e planos</sub><br><br>
-<img src="https://img.shields.io/badge/React-0f172a?style=flat-square&logo=react&logoColor=06b6d4" />
-<img src="https://img.shields.io/badge/TypeScript-0f172a?style=flat-square&logo=typescript&logoColor=06b6d4" />
-<img src="https://img.shields.io/badge/MongoDB-0f172a?style=flat-square&logo=mongodb&logoColor=06b6d4" /><br><br>
-<a href="https://saas-flowdesk.vercel.app/">🌐 Deploy</a> · <a href="https://github.com/Pietro-F-Dev/SaasProject">💻 Código</a>
-</td>
-<td align="center" width="33%">
-<h3>🏥 SaúdeTech</h3>
-<sub>Dashboards para a Vigilância Sanitária de Londrina</sub><br><br>
-<img src="https://img.shields.io/badge/PostgreSQL-0f172a?style=flat-square&logo=postgresql&logoColor=06b6d4" />
-<img src="https://img.shields.io/badge/Docker-0f172a?style=flat-square&logo=docker&logoColor=06b6d4" /><br><br>
-<a href="https://github.com/Pietro-F-Dev/saudetech-dashboards/tree/feature/dashboard-26003554-2">💻 Código</a>
-</td>
-<td align="center" width="33%">
-<h3>💰 OrganizaCash</h3>
-<sub>Controle financeiro com gráficos e indicadores</sub><br><br>
-<img src="https://img.shields.io/badge/React-0f172a?style=flat-square&logo=react&logoColor=06b6d4" />
-<img src="https://img.shields.io/badge/Node.js-0f172a?style=flat-square&logo=nodedotjs&logoColor=06b6d4" /><br><br>
-<a href="https://organizacash.vercel.app/">🌐 Deploy</a> · <a href="https://github.com/Pietro-F-Dev/organizacash">💻 Código</a>
-</td>
-</tr>
-</table>
-
-<!-- ================= TECNOLOGIAS ================= -->
-<h2 align="center">🛠️ Tecnologias</h2>
-
-<table align="center">
-<tr><td align="center"><b>Front-end</b></td><td><img src="https://skillicons.dev/icons?i=html,css,js,ts,react,tailwind,vite" /></td></tr>
-<tr><td align="center"><b>Back-end</b></td><td><img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,postgres,docker" /></td></tr>
-<tr><td align="center"><b>Ferramentas</b></td><td><img src="https://skillicons.dev/icons?i=git,github,vscode,figma,vercel" /></td></tr>
-</table>
-
-<!-- ================= ESTATÍSTICAS ================= -->
-<h2 align="center">📊 Atividade no GitHub</h2>
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com/?user=Pietro-F-Dev&background=00000000&border=06b6d4&ring=06b6d4&fire=1e40af&currStreakNum=06b6d4&sideNums=06b6d4&currStreakLabel=06b6d4&sideLabels=8b949e&dates=8b949e&stroke=1e40af" />
-
-<br><br>
-
-<img width="90%" src="https://ghchart.rshah.org/06b6d4/Pietro-F-Dev" alt="Contribuições" />
-
-</div>
-
-<!-- ================= CONTATO ================= -->
-<h2 align="center">📡 Vamos conversar?</h2>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e40af,100:06b6d4&height=200&section=header&text=Pietro%20Minto&fontSize=56&fontColor=ffffff&fontAlignY=36&desc=Desenvolvedor%20Full%20Stack&descSize=20&descAlignY=57&descColor=e0f2fe" alt="Pietro Minto, Desenvolvedor Full Stack" />
 
 <p align="center">
-  <a href="https://portfolio-pietrofdev.vercel.app"><img src="https://img.shields.io/badge/Portfólio-0f172a?style=for-the-badge&logo=vercel&logoColor=06b6d4" /></a>
-  <a href="https://www.linkedin.com/in/pietro-minto/"><img src="https://img.shields.io/badge/LinkedIn-0f172a?style=for-the-badge&logo=linkedin&logoColor=06b6d4" /></a>
-  <a href="mailto:pietrofminto@gmail.com"><img src="https://img.shields.io/badge/E--mail-0f172a?style=for-the-badge&logo=gmail&logoColor=06b6d4" /></a>
+  Construo aplicações web completas, da interface ao banco de dados, com <b>React</b>, <b>TypeScript</b> e <b>Node.js</b>.<br>
+  Estudo Engenharia de Software na UniCesumar e busco vaga de <b>estágio</b> ou <b>desenvolvedor júnior</b>.
 </p>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,50:1e40af,100:0f172a&height=120&section=footer" />
+<p align="center">
+  <a href="https://portfolio-pietrofdev.vercel.app"><img src="https://img.shields.io/badge/Portfólio-1e40af?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfólio" /></a>
+  <a href="https://www.linkedin.com/in/pietro-minto/"><img src="https://img.shields.io/badge/LinkedIn-1e40af?style=for-the-badge" alt="LinkedIn" /></a>
+  <a href="mailto:pietrofminto@gmail.com"><img src="https://img.shields.io/badge/E--mail-1e40af?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail" /></a>
+</p>
+
+## Projeto principal: Vigente
+
+<a href="https://vigente-contratos.vercel.app"><img width="100%" src="https://raw.githubusercontent.com/Pietro-F-Dev/Vigente/main/imagens/painel.png" alt="Painel do Vigente com o custo mensal, a situação dos contratos e o que decidir primeiro" /></a>
+
+Controle de contratos para pequenas empresas. Em vez de mostrar só o vencimento, calcula a **data limite para avisar o fornecedor**, antes que o contrato renove sozinho.
+
+- **Equipe e permissões:** cada empresa vê só os próprios dados, e o acesso muda por papel (administrador, gestor e leitor).
+- **Decisões com contexto:** agenda, lembretes, reajuste por IPCA, INPC ou IGP-M e comparação de propostas.
+- **Qualidade testada:** testes de regras, de banco e de navegador, que cobrem também segurança e acessibilidade.
+
+`Next.js` `TypeScript` `PostgreSQL` `Prisma` `Tailwind` `Vitest` `Playwright`
+
+**[Testar sem cadastro](https://vigente-contratos.vercel.app)** (botão "Entrar com a conta demo") · **[Ver o código](https://github.com/Pietro-F-Dev/Vigente)**
+
+## Outros projetos
+
+**FlowDesk** · [Site](https://saas-flowdesk.vercel.app) · [Front-end](https://github.com/Pietro-F-Dev/SaasProject) · [API](https://github.com/Pietro-F-Dev/SaasServer)<br>
+Gestão de projetos com kanban, relatórios, equipes e controle de acesso por cargo.<br>
+`React` `TypeScript` `Express` `Prisma` `PostgreSQL`
+
+**StockFlow** · [Site](https://stackflow-app.vercel.app) · [Front-end](https://github.com/Pietro-F-Dev/StockFlow-Front) · [API](https://github.com/Pietro-F-Dev/StockFlow-Back)<br>
+Estoque e vendas, com leitura de código pela câmera e relatórios em CSV e PDF.<br>
+`React` `TypeScript` `Express` `MongoDB` `Jest`
+
+**OrganizaCash** · [Site](https://organizacash.vercel.app) · [Código](https://github.com/Pietro-F-Dev/organizacash)<br>
+Controle financeiro para autônomos, com metas, orçamentos e gráficos.<br>
+`React` `TypeScript` `Styled Components` `Firebase`
+
+**SaúdeTech** · [Código](https://github.com/Pietro-F-Dev/saudetech-dashboards/tree/feature/dashboard-26003554-2)<br>
+Projeto de extensão com a Vigilância Sanitária de Londrina. Criei o indicador dos itens mais reprovados nas vistorias.<br>
+`SQL` `PostgreSQL` `PHP` `Docker`
+
+## Tecnologias
+
+**Front-end**<br>
+<img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,tailwind,vite,html,css" height="40" alt="React, Next.js, TypeScript, JavaScript, Tailwind, Vite, HTML e CSS" />
+
+**Back-end e dados**<br>
+<img src="https://skillicons.dev/icons?i=nodejs,express,prisma,postgres,mongodb" height="40" alt="Node.js, Express, Prisma, PostgreSQL e MongoDB" />
+
+**Testes e ferramentas**<br>
+<img src="https://skillicons.dev/icons?i=vitest,jest,docker,git,github,vercel,figma" height="40" alt="Vitest, Jest, Docker, Git, GitHub, Vercel e Figma" />
+
+## Sobre mim
+
+- **Formação:** Engenharia de Software na UniCesumar e formação Full Stack pelo DevClub
+- **Inglês:** avançado
+- **Onde:** região de Londrina, Paraná, com disponibilidade para trabalho remoto, híbrido ou presencial
+
+Tem uma vaga ou um projeto em mente? [Me chame no LinkedIn](https://www.linkedin.com/in/pietro-minto/) ou [mande um e-mail](mailto:pietrofminto@gmail.com).
