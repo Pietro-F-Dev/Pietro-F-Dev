@@ -1,4 +1,4 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e40af,100:06b6d4&height=200&section=header&text=Pietro%20Minto&fontSize=56&fontColor=ffffff&fontAlignY=36&desc=Desenvolvedor%20Full%20Stack&descSize=20&descAlignY=57&descColor=e0f2fe" alt="Pietro Minto, Desenvolvedor Full Stack" />
+<img width="100%" src="https://raw.githubusercontent.com/Pietro-F-Dev/Pietro-F-Dev/main/imagens/topo.svg" alt="Pietro Minto, desenvolvedor full stack. Levo projetos da ideia até o ar" />
 
 <p align="center">
   Construo aplicações web completas, da interface ao banco de dados, com <b>React</b>, <b>TypeScript</b> e <b>Node.js</b>.<br>
@@ -6,9 +6,9 @@
 </p>
 
 <p align="center">
-  <a href="https://portfolio-pietrofdev.vercel.app"><img src="https://img.shields.io/badge/Portfólio-1e40af?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfólio" /></a>
-  <a href="https://www.linkedin.com/in/pietro-minto/"><img src="https://img.shields.io/badge/LinkedIn-1e40af?style=for-the-badge" alt="LinkedIn" /></a>
-  <a href="mailto:pietrofminto@gmail.com"><img src="https://img.shields.io/badge/E--mail-1e40af?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail" /></a>
+  <a href="https://portfolio-pietrofdev.vercel.app"><img src="https://img.shields.io/badge/Portfólio-2447d8?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfólio" /></a>
+  <a href="https://www.linkedin.com/in/pietro-minto/"><img src="https://img.shields.io/badge/LinkedIn-2447d8?style=for-the-badge" alt="LinkedIn" /></a>
+  <a href="mailto:pietrofminto@gmail.com"><img src="https://img.shields.io/badge/E--mail-2447d8?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail" /></a>
 </p>
 
 ## Projeto principal: FlowDesk
@@ -27,32 +27,27 @@ Plataforma de gestão de projetos no formato SaaS, feita de ponta a ponta: pági
 
 ## Outros projetos
 
-**Vigente** · [Testar sem cadastro](https://vigente-contratos.vercel.app) · [Código](https://github.com/Pietro-F-Dev/Vigente)<br>
-Controle de contratos para pequenas empresas. Calcula a data limite para avisar o fornecedor, antes que o contrato renove sozinho. Tem testes de regras, de banco e de navegador.<br>
-`Next.js` `TypeScript` `PostgreSQL` `Prisma` `Vitest` `Playwright`
+Clique em um cartão para abrir o projeto.
 
-**StockFlow** · [Site](https://stackflow-app.vercel.app) · [Front-end](https://github.com/Pietro-F-Dev/StockFlow-Front) · [API](https://github.com/Pietro-F-Dev/StockFlow-Back)<br>
-Estoque e vendas, com leitura de código pela câmera e relatórios em CSV e PDF.<br>
-`React` `TypeScript` `Express` `MongoDB` `Jest`
+<p align="center">
+  <a href="https://vigente-contratos.vercel.app"><img src="https://raw.githubusercontent.com/Pietro-F-Dev/Pietro-F-Dev/main/imagens/vigente.svg" width="415" alt="Vigente: mostra o prazo para avisar o fornecedor antes de o contrato renovar. Next.js e PostgreSQL" /></a>
+  <a href="https://stackflow-app.vercel.app"><img src="https://raw.githubusercontent.com/Pietro-F-Dev/Pietro-F-Dev/main/imagens/stockflow.svg" width="415" alt="StockFlow: estoque e vendas, com leitura de código pela câmera. React, Express e MongoDB" /></a>
+  <a href="https://organizacash.vercel.app"><img src="https://raw.githubusercontent.com/Pietro-F-Dev/Pietro-F-Dev/main/imagens/organizacash.svg" width="415" alt="OrganizaCash: metas, orçamentos e gráficos para quem trabalha por conta. React e Firebase" /></a>
+  <a href="https://github.com/Pietro-F-Dev/saudetech-dashboards/tree/feature/dashboard-26003554-2"><img src="https://raw.githubusercontent.com/Pietro-F-Dev/Pietro-F-Dev/main/imagens/saudetech.svg" width="415" alt="SaúdeTech: os itens que mais reprovam em vistorias sanitárias de Londrina. SQL, PostgreSQL e PHP" /></a>
+</p>
 
-**OrganizaCash** · [Site](https://organizacash.vercel.app) · [Código](https://github.com/Pietro-F-Dev/organizacash)<br>
-Controle financeiro para autônomos, com metas, orçamentos e gráficos.<br>
-`React` `TypeScript` `Styled Components` `Firebase`
-
-**SaúdeTech** · [Código](https://github.com/Pietro-F-Dev/saudetech-dashboards/tree/feature/dashboard-26003554-2)<br>
-Projeto de extensão com a Vigilância Sanitária de Londrina. Criei o indicador dos itens mais reprovados nas vistorias.<br>
-`SQL` `PostgreSQL` `PHP` `Docker`
+- **Vigente:** dá para testar sem cadastro, pelo botão "Entrar com a conta demo". [Código](https://github.com/Pietro-F-Dev/Vigente)
+- **StockFlow:** código do [front-end](https://github.com/Pietro-F-Dev/StockFlow-Front) e da [API](https://github.com/Pietro-F-Dev/StockFlow-Back)
+- **OrganizaCash:** [código](https://github.com/Pietro-F-Dev/organizacash)
+- **SaúdeTech:** projeto de extensão com a Vigilância Sanitária de Londrina, em que criei o indicador dos itens mais reprovados. [Código](https://github.com/Pietro-F-Dev/saudetech-dashboards/tree/feature/dashboard-26003554-2)
 
 ## Tecnologias
 
-**Front-end**<br>
-<img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,tailwind,vite,html,css" height="40" alt="React, Next.js, TypeScript, JavaScript, Tailwind, Vite, HTML e CSS" />
+<img width="100%" src="https://raw.githubusercontent.com/Pietro-F-Dev/Pietro-F-Dev/main/imagens/tecnologias.svg" alt="Ícones das tecnologias listadas abaixo" />
 
-**Back-end e dados**<br>
-<img src="https://skillicons.dev/icons?i=nodejs,express,prisma,postgres,mongodb" height="40" alt="Node.js, Express, Prisma, PostgreSQL e MongoDB" />
-
-**Testes e ferramentas**<br>
-<img src="https://skillicons.dev/icons?i=vitest,jest,docker,git,github,vercel,figma" height="40" alt="Vitest, Jest, Docker, Git, GitHub, Vercel e Figma" />
+- **Front-end:** React, Next.js, TypeScript, JavaScript, Tailwind, Vite, HTML e CSS
+- **Back-end e dados:** Node.js, Express, Prisma, PostgreSQL e MongoDB
+- **Testes e ferramentas:** Vitest, Jest, Docker, Git, GitHub, Vercel e Figma
 
 ## Sobre mim
 
