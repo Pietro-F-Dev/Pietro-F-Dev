@@ -11,25 +11,25 @@
   <a href="mailto:pietrofminto@gmail.com"><img src="https://img.shields.io/badge/E--mail-1e40af?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail" /></a>
 </p>
 
-## Projeto principal: Vigente
+## Projeto principal: FlowDesk
 
-<a href="https://vigente-contratos.vercel.app"><img width="100%" src="https://raw.githubusercontent.com/Pietro-F-Dev/Vigente/main/imagens/painel.png" alt="Painel do Vigente com o custo mensal, a situação dos contratos e o que decidir primeiro" /></a>
+<a href="https://saas-flowdesk.vercel.app"><img width="100%" src="https://raw.githubusercontent.com/Pietro-F-Dev/Pietro-F-Dev/main/imagens/flowdesk.png" alt="Página inicial do FlowDesk, com um quadro kanban de exemplo" /></a>
 
-Controle de contratos para pequenas empresas. Em vez de mostrar só o vencimento, calcula a **data limite para avisar o fornecedor**, antes que o contrato renove sozinho.
+Plataforma de gestão de projetos no formato SaaS, feita de ponta a ponta: página de apresentação, painel, API e banco de dados.
 
-- **Equipe e permissões:** cada empresa vê só os próprios dados, e o acesso muda por papel (administrador, gestor e leitor).
-- **Decisões com contexto:** agenda, lembretes, reajuste por IPCA, INPC ou IGP-M e comparação de propostas.
-- **Qualidade testada:** testes de regras, de banco e de navegador, que cobrem também segurança e acessibilidade.
+- **Kanban completo:** arrastar e soltar, comentários, etiquetas, prioridade e responsável por tarefa.
+- **Acesso por cargo:** proprietário, admin, membro e visualizador, cada um com suas permissões.
+- **Gestão e números:** relatórios com gráficos, convites para a equipe e painel administrativo.
 
-`Next.js` `TypeScript` `PostgreSQL` `Prisma` `Tailwind` `Vitest` `Playwright`
+`React` `TypeScript` `Tailwind` `Zustand` `Node.js` `Express` `Prisma` `PostgreSQL`
 
-**[Testar sem cadastro](https://vigente-contratos.vercel.app)** (botão "Entrar com a conta demo") · **[Ver o código](https://github.com/Pietro-F-Dev/Vigente)**
+**[Ver o site](https://saas-flowdesk.vercel.app)** · **[Código do front-end](https://github.com/Pietro-F-Dev/SaasProject)** · **[Código da API](https://github.com/Pietro-F-Dev/SaasServer)**
 
 ## Outros projetos
 
-**FlowDesk** · [Site](https://saas-flowdesk.vercel.app) · [Front-end](https://github.com/Pietro-F-Dev/SaasProject) · [API](https://github.com/Pietro-F-Dev/SaasServer)<br>
-Gestão de projetos com kanban, relatórios, equipes e controle de acesso por cargo.<br>
-`React` `TypeScript` `Express` `Prisma` `PostgreSQL`
+**Vigente** · [Testar sem cadastro](https://vigente-contratos.vercel.app) · [Código](https://github.com/Pietro-F-Dev/Vigente)<br>
+Controle de contratos para pequenas empresas. Calcula a data limite para avisar o fornecedor, antes que o contrato renove sozinho. Tem testes de regras, de banco e de navegador.<br>
+`Next.js` `TypeScript` `PostgreSQL` `Prisma` `Vitest` `Playwright`
 
 **StockFlow** · [Site](https://stackflow-app.vercel.app) · [Front-end](https://github.com/Pietro-F-Dev/StockFlow-Front) · [API](https://github.com/Pietro-F-Dev/StockFlow-Back)<br>
 Estoque e vendas, com leitura de código pela câmera e relatórios em CSV e PDF.<br>
