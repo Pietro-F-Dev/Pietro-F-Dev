@@ -1,4 +1,4 @@
-<img width="100%" src="https://raw.githubusercontent.com/Pietro-F-Dev/Pietro-F-Dev/main/imagens/topo.svg" alt="Pietro Minto, desenvolvedor full stack. Levo projetos da ideia até o ar" />
+<img width="100%" src="https://raw.githubusercontent.com/Pietro-F-Dev/Pietro-F-Dev/main/imagens/topo.svg" alt="Pietro Minto, desenvolvedor full stack. Sempre buscando melhorar." />
 
 <p align="center">
   Construo aplicações web completas, da interface ao banco de dados, com <b>React</b>, <b>TypeScript</b> e <b>Node.js</b>.<br>
